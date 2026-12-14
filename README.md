@@ -36,7 +36,3 @@ The report lists every source with a link. Data files come from the Lumbini Deve
 ## Use
 
 Please cite the report and link back here. Text and charts: CC BY 4.0.
-
-## Contact
-
-Sid, Marketing Operations Analyst. LinkedIn: add your link here.
