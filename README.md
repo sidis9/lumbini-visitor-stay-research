@@ -1,6 +1,6 @@
 # Do visitors stay in Lumbini, and if not, why?
 
-I looked at what public data and published studies say about how long visitors stay, which visitor groups stay, and why others leave. I used public sources only. I did not run a survey or interviews.
+I looked at what public data and published studies say about how long visitors stay, which visitor groups stay, and why others leave. I used public sources only. 
 
 **Read the report:** `Why_dont_visitors_stay_in_Lumbini.pdf` (8 pages)
 
